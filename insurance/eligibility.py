@@ -29,7 +29,7 @@ def main():
         print("Not eligible for insurance")
     
 
-def eligibility_check(age: str, alcoholism: str, si: str) -> bool:
+def eligibility_check(age: int, alcoholism: str, si: int) -> bool:
     if alcoholic_check(alcoholism):
         return False
     if not eligible_age_check(age):
@@ -39,7 +39,7 @@ def eligibility_check(age: str, alcoholism: str, si: str) -> bool:
     
     return True
 
-def process_age(age):
+def process_age(age: str) -> int:
     try:
         age = int(age.lower().strip(" years"))
     except ValueError:
