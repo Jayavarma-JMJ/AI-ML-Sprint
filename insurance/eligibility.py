@@ -14,6 +14,13 @@ max_age = 60
 max_si = 50
 valid_SI = {1,2,5,10,15,25,50}
 
+# SI eligiblility per age bracker. AGE_TIERS = ((min_age, max_age, eligible_si))
+AGE_TIERS = (
+    (0, 30, 50),
+    (31, 45, 25),
+    (46, 60, 10)
+)
+
 def main():
     try:
         age = process_age(input("Age (in yrs): "))
@@ -84,15 +91,12 @@ def process_si(si: str) -> int:
 
 def eligible_si_check(age: int, si: int) -> bool:
     """ Check age and SI combination. Returns bool"""
-    if 0 <= age <= 30 and si <= max_si:
-        return True 
-    elif 31 <= age <= 45 and si <= max_si // 2:
-        return True
-    elif 46 <= age <= 60 and si <= max_si // 3:
-        return True
-    else:
-        print("Requested SI is not possible for current age")
-        return False
+    for min_age, max_age, eligible_si in AGE_TIERS:
+        if min_age <= age <= max_age and si <= eligible_si:
+            return True
+        
+    print("Requested SI is not possible for current age")
+    return False
         
 
 if __name__ == "__main__":
