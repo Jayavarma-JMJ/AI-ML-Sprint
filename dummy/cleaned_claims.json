@@ -1,0 +1,37 @@
+[
+    {
+        "claim_id": "CLM-001",
+        "policy_id": "IRDAI-2023-4821",
+        "claimant_name": "Arjun Sharma",
+        "claim_amount": 125000.5,
+        "incident_date": "2026-01-15"
+    },
+    {
+        "claim_id": "CLM-002",
+        "policy_id": "IRDAI-2024-9012",
+        "claimant_name": "Priya Nair",
+        "claim_amount": 45000.0,
+        "incident_date": "2026-02-10"
+    },
+    {
+        "claim_id": "CLM-005",
+        "policy_id": "IRDAI-2025-8832",
+        "claimant_name": "Ananya Iyer",
+        "claim_amount": 210000.0,
+        "incident_date": "2026-03-12"
+    },
+    {
+        "claim_id": "CLM-008",
+        "policy_id": "IRDAI-2024-3310",
+        "claimant_name": "Karan Kapoor",
+        "claim_amount": 50000.75,
+        "incident_date": "2026-04-10"
+    },
+    {
+        "claim_id": "CLM-010",
+        "policy_id": "IRDAI-2026-1009",
+        "claimant_name": "Siddharth Rao",
+        "claim_amount": 75500.0,
+        "incident_date": "2026-05-05"
+    }
+]
