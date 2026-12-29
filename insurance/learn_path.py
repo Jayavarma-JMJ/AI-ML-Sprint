@@ -1,5 +1,6 @@
-from pathlib import Path
 import re
+from pathlib import Path
+
 # Puzzle 1
 # current = Path("/home/ai_ml_sprint/Desktop/AI-ML-Sprint/folder/dummy.csv")
 # print(f"{[parent for parent in current.parts]}")

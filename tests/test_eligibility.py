@@ -1,6 +1,8 @@
 import pytest
+
 import insurance.eligibility as ins
 from insurance.eligibility import InvalidAge, InvalidHistory, InvalidSI
+
 
 def test_str():
     with pytest.raises(InvalidHistory):

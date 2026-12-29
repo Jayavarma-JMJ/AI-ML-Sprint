@@ -1,8 +1,11 @@
-import json, csv
-import httpx
 import argparse
+import csv
+import json
 from datetime import datetime
 from pathlib import Path
+
+import httpx
+
 
 def save_report(pincode: int, post_offices: list[dict], file_format: str) -> Path:
     # 1. Create the outputs/ directory if it doesn't exist yet

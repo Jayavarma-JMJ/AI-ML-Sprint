@@ -1,5 +1,5 @@
-import pytest
 from insurance.batch_claim_processor import clean_currency, validate_row
+
 
 def test_clean_currency():
     assert clean_currency("JKL") is None

@@ -1,6 +1,7 @@
 """Module checks for Health Insurance eligibility"""
 import sys
 
+
 class InvalidHistory(Exception):
     pass
 

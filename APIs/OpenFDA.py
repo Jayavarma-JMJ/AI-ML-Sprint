@@ -24,7 +24,9 @@
 #     print(err)
 
 import argparse
+
 import httpx
+
 
 def fetch_fda_events(search: str | None, limit: int) -> None:
     url = "https://api.fda.gov/drug/event.json"

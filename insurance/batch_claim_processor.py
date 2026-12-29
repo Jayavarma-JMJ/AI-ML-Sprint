@@ -9,8 +9,10 @@ OUTPUT_JSON = Path("dummy/cleaned_claims.json").resolve()
 LOG_FILE = Path("dummy/rejected_rows.log").resolve()
 
 logging.basicConfig(
-    filename=LOG_FILE,
+    filename=LOG_FILE
 )
+
+logger = logging.getLogger(__name__)
 
 def process_claims() -> None:
     cleaned_claims = []
@@ -24,7 +26,7 @@ def process_claims() -> None:
             if is_valid:
                 cleaned_claims.append(cleaned_data)
             else:
-                logging.warning(
+                logger.warning(
                     "Row %d rejected | Reason: %s | Raw data: %s",
                     row_num,
                     error_reason,
